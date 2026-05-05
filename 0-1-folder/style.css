@@ -1,0 +1,29 @@
+*{
+  padding:0;
+  margin:0;
+  box-sizing: border-box;
+}
+
+body{
+  width:95vw;
+  margin-left:20px;
+}
+/* navbar section */
+nav{
+  background-color:burlywood;
+  height:8vh
+}
+
+/* main section */
+.container{
+  display:flex;
+  flex-direction:row;
+  background-color:grey;
+  height:90vh;
+}
+.sidebar{
+  width:10vw;
+  background-color:rgb(77, 214, 173);
+  z-index:5;
+}
+

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>0-1-project</title>
+</head>
+<body>
+  <p>subscribe here</p>
+
+  <p>
+    <button onclick="
+      fun();
+  " class="js-subscribe-button">
+    subscribe</button>
+  </p>
+
+  <input type="text" placeholder="cost of order" onclick="
+  
+  " class="js-input">
+
+  <button onclick="
+    costInput();
+  " class="calculate">calculate</button>
+  
+  <p class="js-cost"></p>
+
+  <script>
+function costInput(){
+const inputButton=document.querySelector('.js-input');
+  let cost=Number(inputButton.value);
+
+  if(cost < 50 ){
+  cost=cost+10;
+  }
+  
+const calculate= document.querySelector('.js-cost')
+ .innerHTML=`$${cost}`;
+}
+
+
+    function fun(){
+      const buttonElement=document.querySelector('.js-subscribe-button');
+    
+      if(buttonElement.innerText==='subscribe'){
+      buttonElement.innerText='subscribed';
+      buttonElement.classList.add('is-subscribed');
+    } else{
+      buttonElement.innerText='subscribe';
+      buttonElement.classList.remove('is-subscribed');
+    }
+    }
+
+
+
+  </script>
+</p>
+</html>
